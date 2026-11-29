@@ -1,6 +1,6 @@
 # Agentica
 
-Agentica is Ruby with static types: a small language with Ruby-like syntax. Every program is checked before it runs, and values never change in place. It stays small on purpose, so people and AI agents can write, read and fix programs with few surprises. Every error has a stable code, a source position and often a hint with the fix.
+Agentica is a small, statically typed language for AI agents and humans. Every program is checked before it runs, and values never change in place. It stays small on purpose, so people and AI agents can write, read and fix programs with few surprises. Every error has a stable code, a source position and often a hint with the fix.
 
 A front end written in Agentica compiles each program to bytecode, and a C VM runs it. Both ship as one binary, `agentica`.
 
